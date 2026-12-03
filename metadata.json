@@ -1,0 +1,6 @@
+{
+  "name": "SMART VILLAGE — Sistem Informasi & Tata Kelola Desa Terpadu",
+  "description": "Platform digital terpadu pemerintah desa untuk pelayanan administrasi, APBDes, inventaris aset, arsip DMS, dan kesiapan audit BPK/APIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
